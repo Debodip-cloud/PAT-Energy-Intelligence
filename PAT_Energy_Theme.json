@@ -1,0 +1,14 @@
+{
+  "name": "PAT Energy Intelligence",
+  "dataColors": [
+    "#0D9488",
+    "#416A99",
+    "#E0A33B",
+    "#6E869D",
+    "#4B9DC0",
+    "#C87455"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#142B40",
+  "tableAccent": "#0D9488"
+}
